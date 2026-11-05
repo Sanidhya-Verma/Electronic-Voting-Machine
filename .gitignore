@@ -1,0 +1,18 @@
+# Vivado / Xilinx temporary folders & logs
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+.Xil/
+*.jou
+*.log
+*.str
+*.dcp
+
+# Verilog simulation & waveform files
+*.vcd
+*.vvp
+*.out
+*.wdb
+xsim.dir/
